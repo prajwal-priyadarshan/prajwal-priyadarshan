@@ -6,11 +6,8 @@
 
 </div>
 
-## Tech Stack
+<div align="center">
 
-- **Languages:** C++, Python, TypeScript, JavaScript, SQL
-- **Frontend:** React.js, TailwindCSS, HTML5, CSS3
-- **Backend & Systems:** Node.js, Express.js, FastAPI, Flask, REST APIs, Microservices, Redis Queues
-- **Databases:** PostgreSQL, MongoDB, Redis, Supabase, Neo4j
-- **AI/ML & GenAI:** PyTorch, TensorFlow, Scikit-learn, LLMs, RAG, GenAI, LangChain, LangGraph
-- **Tools & DevOps:** Git, GitHub, Docker
+<img src="assets/tech.jpg" alt="Tech stack. Languages: C++, Python, TypeScript, JavaScript, SQL. Frontend: React.js, TailwindCSS, HTML5, CSS3. Backend and systems: Node.js, Express.js, FastAPI, Flask, REST APIs, Microservices, Redis Queues. Databases: PostgreSQL, MongoDB, Redis, Supabase, Neo4j. AI/ML and GenAI: PyTorch, TensorFlow, Scikit-learn, LLMs, RAG, LangChain, LangGraph. Tools and DevOps: Git, GitHub, Docker" width="100%">
+
+</div>
