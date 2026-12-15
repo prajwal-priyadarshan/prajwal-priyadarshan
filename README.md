@@ -1,23 +1,7 @@
 <div align="center">
 
-<img src="assets/hero.png" alt="Hi, I am Prajwal Priyadarshan G. B.Tech CSE (AI), Amrita Vishwa Vidyapeetham" width="100%">
+<img src="assets/hero.jpg" alt="A white and red helmet with a blossom design. Prajwal Priyadarshan G, AI developer tooling. B.Tech CSE (AI), Amrita Vishwa Vidyapeetham, 2024 to 2028" width="100%">
 
-<img src="assets/proj.png" alt="Projects: Sambhaash AI, RepoGuardian AI, StockSense AI" width="100%">
-
-<a href="https://sambhaash-ai.vercel.app/"><img src="https://img.shields.io/badge/Sambhaash_AI-Live-2b2f37?style=for-the-badge" alt="Sambhaash AI live"></a>
-<a href="https://repo-guardian-ai.vercel.app/"><img src="https://img.shields.io/badge/RepoGuardian_AI-Live-2b2f37?style=for-the-badge" alt="RepoGuardian AI live"></a>
-<a href="https://github.com/prajwal-priyadarshan/Sambhaash_AI"><img src="https://img.shields.io/badge/Sambhaash_AI-Code-2b2f37?style=for-the-badge" alt="Sambhaash AI code"></a>
-<a href="https://github.com/prajwal-priyadarshan/RepoGuardian_ai"><img src="https://img.shields.io/badge/RepoGuardian_AI-Code-2b2f37?style=for-the-badge" alt="RepoGuardian AI code"></a>
-<a href="https://github.com/prajwal-priyadarshan/StockSense-AI"><img src="https://img.shields.io/badge/StockSense_AI-Code-2b2f37?style=for-the-badge" alt="StockSense AI code"></a>
-
-<img src="assets/tech.png" alt="Tech stack" width="100%">
-
-<img src="assets/connect.png" alt="Connect with me" width="100%">
-
-<a href="https://www.prajwal-priyadarshan.me"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"></a>
-<a href="https://github.com/prajwal-priyadarshan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://www.linkedin.com/in/prajwal-priyadarshan"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://leetcode.com/u/F640JVUokd/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
-<a href="mailto:prajwalpriyadarshan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+[Portfolio](https://www.prajwal-priyadarshan.me) &nbsp;·&nbsp; [GitHub](https://github.com/prajwal-priyadarshan) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/prajwal-priyadarshan) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/F640JVUokd/) &nbsp;·&nbsp; [Email](mailto:prajwalpriyadarshan@gmail.com)
 
 </div>
