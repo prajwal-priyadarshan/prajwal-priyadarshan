@@ -5,3 +5,12 @@
 [Portfolio](https://www.prajwal-priyadarshan.me) &nbsp;·&nbsp; [GitHub](https://github.com/prajwal-priyadarshan) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/prajwal-priyadarshan) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/F640JVUokd/) &nbsp;·&nbsp; [Email](mailto:prajwalpriyadarshan@gmail.com)
 
 </div>
+
+## Tech Stack
+
+- **Languages:** C++, Python, TypeScript, JavaScript, SQL
+- **Frontend:** React.js, TailwindCSS, HTML5, CSS3
+- **Backend & Systems:** Node.js, Express.js, FastAPI, Flask, REST APIs, Microservices, Redis Queues
+- **Databases:** PostgreSQL, MongoDB, Redis, Supabase, Neo4j
+- **AI/ML & GenAI:** PyTorch, TensorFlow, Scikit-learn, LLMs, RAG, GenAI, LangChain, LangGraph
+- **Tools & DevOps:** Git, GitHub, Docker
