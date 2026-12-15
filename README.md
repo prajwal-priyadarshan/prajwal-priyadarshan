@@ -8,6 +8,6 @@
 
 <div align="center">
 
-<img src="assets/tech.jpg" alt="Tech stack. Languages: C++, Python, TypeScript, JavaScript, SQL. Frontend: React.js, TailwindCSS, HTML5, CSS3. Backend and systems: Node.js, Express.js, FastAPI, Flask, REST APIs, Microservices, Redis Queues. Databases: PostgreSQL, MongoDB, Redis, Supabase, Neo4j. AI/ML and GenAI: PyTorch, TensorFlow, Scikit-learn, LLMs, RAG, LangChain, LangGraph. Tools and DevOps: Git, GitHub, Docker" width="100%">
+<img src="assets/tech.jpg" alt="Tech stack. Languages: C++, Python, TypeScript, JavaScript, SQL. Frontend: React.js, TailwindCSS, HTML5, CSS3. Backend and systems: Node.js, Express.js, FastAPI, Flask, REST APIs, Microservices, Redis Queues, Twilio. Databases: PostgreSQL, MongoDB, Redis, Supabase, Neo4j. AI/ML and GenAI: PyTorch, TensorFlow, Scikit-learn, LLMs, RAG, STT/TTS, LangChain, LangGraph. Tools and DevOps: Git, GitHub, Docker, Vercel, GitHub API" width="100%">
 
 </div>
