@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+<style>.t{font-family:'Avenir Next','Futura','Montserrat','Helvetica Neue',Arial,sans-serif}
+@keyframes in{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:none}}
+.r0{animation:in .7s cubic-bezier(.2,.8,.2,1) 0.25s both}
+.r1{animation:in .7s cubic-bezier(.2,.8,.2,1) 0.43s both}
+.r2{animation:in .7s cubic-bezier(.2,.8,.2,1) 0.61s both}
+.r3{animation:in .7s cubic-bezier(.2,.8,.2,1) 0.79s both}
+.r4{animation:in .7s cubic-bezier(.2,.8,.2,1) 0.97s both}
+.r5{animation:in .7s cubic-bezier(.2,.8,.2,1) 1.15s both}
+
+@keyframes rev{0%{transform:rotate(-120deg)}35%{transform:rotate(95deg)}45%{transform:rotate(70deg)}60%{transform:rotate(100deg)}100%{transform:rotate(-120deg)}}
+.nd{transform-origin:1080px 110px;animation:rev 4s cubic-bezier(.5,0,.3,1) infinite}
+</style>
+<rect width="1200" height="750" rx="18" fill="#0b0b0d"/>
+<rect width="1200" height="4" fill="#ff3b1f"/>
+<text class="t" x="52" y="92" font-size="58" font-weight="700" font-style="italic" letter-spacing="4" fill="#f1ece3">SPEC SHEET</text>
+<text class="t" x="56" y="130" font-size="15" letter-spacing="6" fill="#7d7a74">WHAT'S UNDER THE FAIRING</text>
+<g>
+<path d="M1018 148 A70 70 0 1 1 1142 148" fill="none" stroke="#26262a" stroke-width="10" stroke-linecap="round"/>
+<path d="M1128 70 A70 70 0 0 1 1142 148" fill="none" stroke="#ff3b1f" stroke-width="10" stroke-linecap="round"/>
+<line class="nd" x1="1080" y1="110" x2="1080" y2="52" stroke="#f1ece3" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1080" cy="110" r="7" fill="#ff3b1f"/>
+<text class="t" x="1080" y="160" text-anchor="middle" font-size="11" letter-spacing="3" fill="#7d7a74">RPM ×1000</text>
+</g>
+<g class="r0"><line x1="56" x2="1144" y1="170" y2="170" stroke="#222226"/>
+<text class="t" x="56" y="204" font-size="17" font-weight="700" letter-spacing="5" fill="#ff3b1f">01  ENGINE</text>
+<text class="t" x="56" y="228" font-size="13" letter-spacing="3" fill="#7d7a74">LANGUAGES</text>
+<text class="t" x="330" y="214" font-size="24" fill="#f1ece3">Python<tspan fill="#ff3b1f">  /  </tspan>TypeScript<tspan fill="#ff3b1f">  /  </tspan>C++<tspan fill="#ff3b1f">  /  </tspan>JavaScript<tspan fill="#ff3b1f">  /  </tspan>SQL</text></g><g class="r1"><line x1="56" x2="1144" y1="248" y2="248" stroke="#222226"/>
+<text class="t" x="56" y="282" font-size="17" font-weight="700" letter-spacing="5" fill="#ff3b1f">02  CHASSIS</text>
+<text class="t" x="56" y="306" font-size="13" letter-spacing="3" fill="#7d7a74">FRONTEND</text>
+<text class="t" x="330" y="292" font-size="24" fill="#f1ece3">React.js<tspan fill="#ff3b1f">  /  </tspan>TailwindCSS<tspan fill="#ff3b1f">  /  </tspan>HTML5<tspan fill="#ff3b1f">  /  </tspan>CSS3</text></g><g class="r2"><line x1="56" x2="1144" y1="326" y2="326" stroke="#222226"/>
+<text class="t" x="56" y="360" font-size="17" font-weight="700" letter-spacing="5" fill="#ff3b1f">03  DRIVETRAIN</text>
+<text class="t" x="56" y="384" font-size="13" letter-spacing="3" fill="#7d7a74">BACKEND &amp; SYSTEMS</text>
+<text class="t" x="330" y="370" font-size="24" fill="#f1ece3">Node.js<tspan fill="#ff3b1f">  /  </tspan>Express.js<tspan fill="#ff3b1f">  /  </tspan>FastAPI<tspan fill="#ff3b1f">  /  </tspan>Flask<tspan fill="#ff3b1f">  /  </tspan>REST APIs</text><text class="t" x="330" y="406" font-size="24" fill="#f1ece3">Microservices<tspan fill="#ff3b1f">  /  </tspan>Redis Queues<tspan fill="#ff3b1f">  /  </tspan>Twilio</text></g><g class="r3"><line x1="56" x2="1144" y1="440" y2="440" stroke="#222226"/>
+<text class="t" x="56" y="474" font-size="17" font-weight="700" letter-spacing="5" fill="#ff3b1f">04  FUEL TANK</text>
+<text class="t" x="56" y="498" font-size="13" letter-spacing="3" fill="#7d7a74">DATA</text>
+<text class="t" x="330" y="484" font-size="24" fill="#f1ece3">PostgreSQL<tspan fill="#ff3b1f">  /  </tspan>MongoDB<tspan fill="#ff3b1f">  /  </tspan>Redis<tspan fill="#ff3b1f">  /  </tspan>Supabase<tspan fill="#ff3b1f">  /  </tspan>Neo4j</text></g><g class="r4"><line x1="56" x2="1144" y1="518" y2="518" stroke="#222226"/>
+<text class="t" x="56" y="552" font-size="17" font-weight="700" letter-spacing="5" fill="#ff3b1f">05  ELECTRONICS</text>
+<text class="t" x="56" y="576" font-size="13" letter-spacing="3" fill="#7d7a74">AI / GENAI</text>
+<text class="t" x="330" y="562" font-size="24" fill="#f1ece3">PyTorch<tspan fill="#ff3b1f">  /  </tspan>TensorFlow<tspan fill="#ff3b1f">  /  </tspan>Scikit-learn<tspan fill="#ff3b1f">  /  </tspan>LLMs<tspan fill="#ff3b1f">  /  </tspan>RAG</text><text class="t" x="330" y="598" font-size="24" fill="#f1ece3">LangChain<tspan fill="#ff3b1f">  /  </tspan>LangGraph<tspan fill="#ff3b1f">  /  </tspan>STT/TTS</text></g><g class="r5"><line x1="56" x2="1144" y1="632" y2="632" stroke="#222226"/>
+<text class="t" x="56" y="666" font-size="17" font-weight="700" letter-spacing="5" fill="#ff3b1f">06  PIT CREW</text>
+<text class="t" x="56" y="690" font-size="13" letter-spacing="3" fill="#7d7a74">SHIP IT</text>
+<text class="t" x="330" y="676" font-size="24" fill="#f1ece3">Git<tspan fill="#ff3b1f">  /  </tspan>GitHub<tspan fill="#ff3b1f">  /  </tspan>GitHub API<tspan fill="#ff3b1f">  /  </tspan>Docker<tspan fill="#ff3b1f">  /  </tspan>Vercel</text></g>
+</svg>
