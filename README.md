@@ -1,37 +1,14 @@
-```
-PRAJWAL(1)                    User Commands                     PRAJWAL(1)
+<img src="assets/hero.svg" alt="Prajwal Priyadarshan G. Building React frontends, shipping FastAPI backends, wiring LLMs with LangGraph. B.Tech CSE (AI) at Amrita, class of 2028." width="100%">
 
-NAME
-       prajwal - prajwal priyadarshan g, cse (ai) student who ships
+<br>
 
-SYNOPSIS
-       prajwal [--frontend] [--backend] [--ai] [--ship] <idea>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prajwal-priyadarshan/prajwal-priyadarshan/output/snake-dark.svg">
+  <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/prajwal-priyadarshan/prajwal-priyadarshan/output/snake-light.svg" width="100%">
+</picture>
 
-DESCRIPTION
-       Takes an idea and returns a working product. Builds React
-       frontends, backend services and the infra to ship them.
+<br>
 
-       Currently compiling: B.Tech CSE (AI)
-       Amrita Vishwa Vidyapeetham, 2024 - 2028.
+`python` `typescript` `c++` `react` `node` `fastapi` `flask` `postgres` `mongodb` `redis` `supabase` `neo4j` `pytorch` `langchain` `langgraph` `rag` `docker` `vercel`
 
-OPTIONS
-       --lang       python, typescript, c++, javascript, sql
-       --frontend   react, tailwindcss, html5, css3
-       --backend    node.js, express, fastapi, flask, rest apis,
-                    microservices, redis queues, twilio
-       --data       postgresql, mongodb, redis, supabase, neo4j
-       --ai         pytorch, tensorflow, scikit-learn, llms, rag,
-                    langchain, langgraph, stt/tts
-       --ship       git, github, docker, vercel
-
-EXIT STATUS
-       0      it shipped.
-       1      it's in the backlog. it will ship.
-
-BUGS
-       Still in beta. Stable release expected 2028.
-
-SEE ALSO
-```
-
-[**portfolio**(1)](https://www.prajwal-priyadarshan.me) &nbsp;·&nbsp; [**linkedin**(1)](https://www.linkedin.com/in/prajwal-priyadarshan) &nbsp;·&nbsp; [**leetcode**(1)](https://leetcode.com/u/F640JVUokd/) &nbsp;·&nbsp; [**email**(1)](mailto:prajwalpriyadarshan@gmail.com)
+[portfolio](https://www.prajwal-priyadarshan.me) &nbsp;/&nbsp; [linkedin](https://www.linkedin.com/in/prajwal-priyadarshan) &nbsp;/&nbsp; [leetcode](https://leetcode.com/u/F640JVUokd/) &nbsp;/&nbsp; [email](mailto:prajwalpriyadarshan@gmail.com)
