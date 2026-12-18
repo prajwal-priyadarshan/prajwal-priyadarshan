@@ -1,12 +1,21 @@
-### Prajwal Priyadarshan G
+```console
+~ $ whoami
+prajwal priyadarshan g
+b.tech cse (ai) · amrita vishwa vidyapeetham · 2024 → 2028
 
-B.Tech CSE (AI) · Amrita Vishwa Vidyapeetham · 2024–2028
+~ $ cat about.txt
+i build react frontends, backend services and the infra to ship them.
 
-**Languages** · Python, TypeScript, C++, JavaScript, SQL  
-**Frontend** · React.js, TailwindCSS, HTML5, CSS3  
-**Backend** · Node.js, Express.js, FastAPI, Flask, REST APIs, Microservices, Redis Queues, Twilio  
-**Data** · PostgreSQL, MongoDB, Redis, Supabase, Neo4j  
-**AI / GenAI** · PyTorch, TensorFlow, Scikit-learn, LLMs, RAG, LangChain, LangGraph, STT/TTS  
-**Tools** · Git, GitHub, Docker, Vercel
+~ $ tree stack/
+stack/
+├── languages/   python · typescript · c++ · javascript · sql
+├── frontend/    react · tailwindcss · html5 · css3
+├── backend/     node.js · express · fastapi · flask · rest · microservices · redis queues · twilio
+├── data/        postgresql · mongodb · redis · supabase · neo4j
+├── ai/          pytorch · tensorflow · scikit-learn · llms · rag · langchain · langgraph · stt/tts
+└── ship/        git · github · docker · vercel
 
-[Portfolio](https://www.prajwal-priyadarshan.me) · [LinkedIn](https://www.linkedin.com/in/prajwal-priyadarshan) · [LeetCode](https://leetcode.com/u/F640JVUokd/) · [Email](mailto:prajwalpriyadarshan@gmail.com)
+~ $ ping prajwal
+```
+
+→ [portfolio](https://www.prajwal-priyadarshan.me) &nbsp; → [linkedin](https://www.linkedin.com/in/prajwal-priyadarshan) &nbsp; → [leetcode](https://leetcode.com/u/F640JVUokd/) &nbsp; → [email](mailto:prajwalpriyadarshan@gmail.com)
