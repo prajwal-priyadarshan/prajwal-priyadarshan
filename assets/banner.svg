@@ -45,6 +45,6 @@
   <text class="sans in" style="animation-delay:.3s" x="54" y="226" font-size="44" font-weight="700" letter-spacing="4">PRIYADARSHAN</text>
   <rect class="rule" x="56" y="246" width="64" height="2"/>
   <text class="mono in" style="animation-delay:.6s" x="56" y="406" font-size="12" letter-spacing="2" fill-opacity=".55">B.TECH CSE (AI) — AMRITA ’28</text>
-  <text class="mono in" style="animation-delay:.75s" x="1144" y="406" text-anchor="end" font-size="12" letter-spacing="2" fill-opacity=".55">REACT  /  FASTAPI  /  LANGGRAPH</text>
+  <text class="mono in" style="animation-delay:.75s" x="1144" y="406" text-anchor="end" font-size="12" letter-spacing="2" fill-opacity=".55">FRONTEND  /  BACKEND  /  AI</text>
 </g>
 </svg>
