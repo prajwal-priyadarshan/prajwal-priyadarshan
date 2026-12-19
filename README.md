@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Prajwal Priyadarshan, full-stack and AI engineer. A motorcyclist rides through a dark tunnel." width="100%">
+<img src="assets/hero-banner.svg" alt="Prajwal Priyadarshan, full-stack and AI engineer. A motorcyclist rides through a dark tunnel." width="100%">
 
 <img src="assets/about.svg" alt="I build software end to end: the interface, the API and the AI that runs behind it. B.Tech CSE (AI) at Amrita Vishwa Vidyapeetham, class of 2028." width="100%">
 
