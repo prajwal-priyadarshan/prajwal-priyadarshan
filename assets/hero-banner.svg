@@ -51,6 +51,8 @@
   <text class="sans in" style="animation-delay:.15s" x="54" y="180" font-size="44" font-weight="200" letter-spacing="10">PRAJWAL</text>
   <text class="sans in" style="animation-delay:.3s" x="54" y="226" font-size="44" font-weight="700" letter-spacing="4">PRIYADARSHAN</text>
   <rect class="rule" x="56" y="246" width="64" height="2"/>
+  <text class="sans in" style="animation-delay:.6s" x="56" y="392" font-size="17" font-weight="300" font-style="italic" fill-opacity=".8">“Make it work, make it right, make it fast.”</text>
+  <text class="mono in" style="animation-delay:.7s" x="56" y="416" font-size="11" letter-spacing="2" fill-opacity=".5">— KENT BECK</text>
 </g>
 <g transform="translate(0 438)">
   <rect width="1200" height="200" fill="url(#bg2)"/>
